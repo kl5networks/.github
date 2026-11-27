@@ -13,7 +13,7 @@ Most surviving Protels and Nortel Millenniums sit in garages collecting dust, be
 | [kl5core](https://github.com/kl5networks/kl5core) | Payphone manager building blocks: the Protel XNet protocol and downloads, KL5-Net, Millennium tables |
 | [kl5-v90d](https://github.com/kl5networks/kl5-v90d) | A 56k answering modem on a SIP line, built on CasualArclamp's BinModem |
 | [millennium-emulator](https://github.com/kl5networks/millennium-emulator) | A Nortel Millennium in software, running its own firmware |
-| protel-emulator | Coming soon: Protel 4000/8000, 7000 and UPMS1200 in software |
+| [protel-emulator](https://github.com/kl5networks/protel-emulator) | Protel 4000/8000, 7000 and UPMS1200 in software |
 
 **KL5-NET Desktop**, a free Windows program that programs Protels and Millenniums from your own PC: [download](https://console.kl5networks.com/api/download?f=kl5net-desktop).
 
